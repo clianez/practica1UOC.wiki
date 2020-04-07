@@ -6,4 +6,4 @@ La actividad ha sido realizada por Cristina Liánez López y Manuel Padrón Mart
 
 * src: carpeta con el código Python generado para obtener los datos.
 * : contiene el archivo .csv con los datos.
-* : documento PDF con las respuestas a las preguntas y los nombres de los componentes del grupo. 
+* pdf: documento PDF con las respuestas a las preguntas y los nombres de los componentes del grupo. 
